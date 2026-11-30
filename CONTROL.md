@@ -6,7 +6,7 @@ send_days: Sun,Mon,Tue,Wed,Thu
 uae_send_days: Mon,Tue,Wed,Thu,Fri
 followups: on
 followup_days: 7
-approved_batches: [G2, G3, I1, I2, I3, I4, I5]
+approved_batches: [G2, G3, I1, I2, I3, I4, I5, N1]
 
 ## How approval works
 - New firms land in `pending/` as a batch (e.g. G1). Each batch is shown to Hussain (firm, person, role, address, hook).
